@@ -1,0 +1,184 @@
+{
+  "A1_pos_freq": [
+    {
+      "label": "L_pos=4",
+      "run_dir": "outputs\\ablation\\A1_pos_freq\\L_pos4",
+      "psnr": 23.81489331202707,
+      "ssim": 0.8421581728117806,
+      "mse": 0.004410461173392832,
+      "psnr_std": 1.5326886738275127,
+      "ssim_std": 0.020872120156999862,
+      "config": {
+        "iterations": 2000,
+        "num_samples": 64,
+        "hidden_dim": 128,
+        "num_layers": 6,
+        "position_frequencies": 4
+      }
+    },
+    {
+      "label": "L_pos=6",
+      "run_dir": "outputs\\ablation\\A1_pos_freq\\L_pos6",
+      "psnr": 24.69511654428903,
+      "ssim": 0.866474096264158,
+      "mse": 0.003535629632616682,
+      "psnr_std": 1.2624022551117313,
+      "ssim_std": 0.013193173450214956,
+      "config": {
+        "iterations": 2000,
+        "num_samples": 64,
+        "hidden_dim": 128,
+        "num_layers": 6,
+        "position_frequencies": 6
+      }
+    },
+    {
+      "label": "L_pos=8 (baseline)",
+      "run_dir": "outputs\\ablation\\A1_pos_freq\\L_pos8_baseline",
+      "psnr": 24.558882311601558,
+      "ssim": 0.8622677326202393,
+      "mse": 0.003697689323286925,
+      "psnr_std": 1.4622962652610376,
+      "ssim_std": 0.017107601999919095,
+      "config": {
+        "iterations": 2000,
+        "num_samples": 64,
+        "hidden_dim": 128,
+        "num_layers": 6,
+        "position_frequencies": 8
+      }
+    },
+    {
+      "label": "L_pos=10",
+      "run_dir": "outputs\\ablation\\A1_pos_freq\\L_pos10",
+      "psnr": 24.593349908021526,
+      "ssim": 0.8533088607447488,
+      "mse": 0.003642258350737393,
+      "psnr_std": 1.3616381886402409,
+      "ssim_std": 0.01626670571469311,
+      "config": {
+        "iterations": 2000,
+        "num_samples": 64,
+        "hidden_dim": 128,
+        "num_layers": 6,
+        "position_frequencies": 10
+      }
+    }
+  ],
+  "A2_num_samples": [
+    {
+      "label": "N=16",
+      "run_dir": "outputs\\ablation\\A2_num_samples\\N16",
+      "psnr": 21.86440914725235,
+      "ssim": 0.7418752227510724,
+      "mse": 0.0069180255689259085,
+      "psnr_std": 1.53687863515009,
+      "ssim_std": 0.04199443051822276,
+      "config": {
+        "iterations": 2000,
+        "num_samples": 16,
+        "hidden_dim": 128,
+        "num_layers": 6,
+        "position_frequencies": 8
+      }
+    },
+    {
+      "label": "N=32",
+      "run_dir": "outputs\\ablation\\A2_num_samples\\N32",
+      "psnr": 23.30114590516053,
+      "ssim": 0.8198428877762386,
+      "mse": 0.004977328054207776,
+      "psnr_std": 1.5814929948836298,
+      "ssim_std": 0.024054976259497034,
+      "config": {
+        "iterations": 2000,
+        "num_samples": 32,
+        "hidden_dim": 128,
+        "num_layers": 6,
+        "position_frequencies": 8
+      }
+    },
+    {
+      "label": "N=64 (baseline)",
+      "run_dir": "outputs\\ablation\\A2_num_samples\\N64_baseline",
+      "psnr": 24.558882311601558,
+      "ssim": 0.8622677326202393,
+      "mse": 0.003697689323286925,
+      "psnr_std": 1.4622962652610376,
+      "ssim_std": 0.017107601999919095,
+      "config": {
+        "iterations": 2000,
+        "num_samples": 64,
+        "hidden_dim": 128,
+        "num_layers": 6,
+        "position_frequencies": 8
+      }
+    },
+    {
+      "label": "N=128",
+      "run_dir": "outputs\\ablation\\A2_num_samples\\N128",
+      "psnr": 24.78049421094466,
+      "ssim": 0.8733915047986167,
+      "mse": 0.0035174619905384524,
+      "psnr_std": 1.4661862623969548,
+      "ssim_std": 0.01708163814005158,
+      "config": {
+        "iterations": 2000,
+        "num_samples": 128,
+        "hidden_dim": 128,
+        "num_layers": 6,
+        "position_frequencies": 8
+      }
+    }
+  ],
+  "A3_network_size": [
+    {
+      "label": "64\u00d74 (small)",
+      "run_dir": "outputs\\ablation\\A3_network_size\\64x4_small",
+      "psnr": 23.469169688696166,
+      "ssim": 0.8286444970539638,
+      "mse": 0.0047600751110751715,
+      "psnr_std": 1.4959139640383456,
+      "ssim_std": 0.024728926045565626,
+      "config": {
+        "iterations": 2000,
+        "num_samples": 64,
+        "hidden_dim": 64,
+        "num_layers": 4,
+        "position_frequencies": 8
+      }
+    },
+    {
+      "label": "128\u00d76 (baseline)",
+      "run_dir": "outputs\\ablation\\A3_network_size\\128x6_baseline",
+      "psnr": 24.558882311601558,
+      "ssim": 0.8622677326202393,
+      "mse": 0.003697689323286925,
+      "psnr_std": 1.4622962652610376,
+      "ssim_std": 0.017107601999919095,
+      "config": {
+        "iterations": 2000,
+        "num_samples": 64,
+        "hidden_dim": 128,
+        "num_layers": 6,
+        "position_frequencies": 8
+      }
+    },
+    {
+      "label": "192\u00d78 (large)",
+      "run_dir": "outputs\\ablation\\A3_network_size\\192x8_large",
+      "psnr": 25.11383270663967,
+      "ssim": 0.8733981932912555,
+      "mse": 0.00324897444806993,
+      "psnr_std": 1.4278977692595298,
+      "ssim_std": 0.014611001127439743,
+      "config": {
+        "iterations": 2000,
+        "num_samples": 64,
+        "hidden_dim": 192,
+        "num_layers": 8,
+        "position_frequencies": 8
+      }
+    }
+  ]
+}

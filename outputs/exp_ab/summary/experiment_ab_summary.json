@@ -1,0 +1,18 @@
+{
+  "dataset_dir": "data/tiny_nerf",
+  "device": "cuda",
+  "iterations": 2000,
+  "batch_size": 4096,
+  "learning_rate": 0.0005,
+  "a_seeds": [
+    0,
+    1,
+    42
+  ],
+  "b_seed": 42,
+  "experiment_A_rows": 6,
+  "experiment_B_rows": 7,
+  "tables_dir": "outputs\\exp_ab\\tables",
+  "runs_dir": "outputs\\exp_ab\\runs",
+  "benchmarks_dir": "outputs\\exp_ab\\benchmarks"
+}

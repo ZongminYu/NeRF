@@ -1,0 +1,124 @@
+{
+  "checkpoint": "D:\\projects\\NeRF\\outputs\\ablation\\A3_network_size\\128x6_baseline\\checkpoints\\latest.pt",
+  "dataset_dir": "D:\\projects\\NeRF\\data\\tiny_nerf",
+  "split": "test",
+  "num_images": 14,
+  "mse": {
+    "mean": 0.003697689323286925,
+    "std": 0.0011860310649308898,
+    "min": 0.0021151164546608925,
+    "max": 0.005283025559037924
+  },
+  "psnr": {
+    "mean": 24.558882311601558,
+    "std": 1.4622962652610376,
+    "min": 22.771172882109816,
+    "max": 26.746657161261545
+  },
+  "ssim": {
+    "mean": 0.8622677326202393,
+    "std": 0.017107601999919095,
+    "min": 0.8374907374382019,
+    "max": 0.8944607973098755
+  },
+  "per_image": [
+    {
+      "image_index": 92,
+      "image_path": "data\\tiny_nerf\\images\\frame_000.png",
+      "mse": 0.002146526938304305,
+      "psnr": 26.68263656877764,
+      "ssim": 0.8944607973098755
+    },
+    {
+      "image_index": 93,
+      "image_path": "data\\tiny_nerf\\images\\frame_008.png",
+      "mse": 0.003077056026086211,
+      "psnr": 25.118645961806955,
+      "ssim": 0.8630673289299011
+    },
+    {
+      "image_index": 94,
+      "image_path": "data\\tiny_nerf\\images\\frame_016.png",
+      "mse": 0.0038636543322354555,
+      "psnr": 24.13001735340898,
+      "ssim": 0.8429597020149231
+    },
+    {
+      "image_index": 95,
+      "image_path": "data\\tiny_nerf\\images\\frame_024.png",
+      "mse": 0.003958154935389757,
+      "psnr": 24.02507210061943,
+      "ssim": 0.8374907374382019
+    },
+    {
+      "image_index": 96,
+      "image_path": "data\\tiny_nerf\\images\\frame_032.png",
+      "mse": 0.003000619588419795,
+      "psnr": 25.227890599307635,
+      "ssim": 0.8568930625915527
+    },
+    {
+      "image_index": 97,
+      "image_path": "data\\tiny_nerf\\images\\frame_040.png",
+      "mse": 0.0027979607693850994,
+      "psnr": 25.531583791075995,
+      "ssim": 0.8670986890792847
+    },
+    {
+      "image_index": 98,
+      "image_path": "data\\tiny_nerf\\images\\frame_048.png",
+      "mse": 0.005090048070997,
+      "psnr": 22.93278116117042,
+      "ssim": 0.8439688682556152
+    },
+    {
+      "image_index": 99,
+      "image_path": "data\\tiny_nerf\\images\\frame_056.png",
+      "mse": 0.005283025559037924,
+      "psnr": 22.771172882109816,
+      "ssim": 0.8453948497772217
+    },
+    {
+      "image_index": 100,
+      "image_path": "data\\tiny_nerf\\images\\frame_064.png",
+      "mse": 0.002161615528166294,
+      "psnr": 26.652215485160152,
+      "ssim": 0.8794386982917786
+    },
+    {
+      "image_index": 101,
+      "image_path": "data\\tiny_nerf\\images\\frame_072.png",
+      "mse": 0.005185974761843681,
+      "psnr": 22.851696011067162,
+      "ssim": 0.8710724115371704
+    },
+    {
+      "image_index": 102,
+      "image_path": "data\\tiny_nerf\\images\\frame_080.png",
+      "mse": 0.004952435381710529,
+      "psnr": 23.05181182331491,
+      "ssim": 0.8528256416320801
+    },
+    {
+      "image_index": 103,
+      "image_path": "data\\tiny_nerf\\images\\frame_088.png",
+      "mse": 0.005100209731608629,
+      "psnr": 22.924119644104024,
+      "ssim": 0.8578271865844727
+    },
+    {
+      "image_index": 104,
+      "image_path": "data\\tiny_nerf\\images\\frame_096.png",
+      "mse": 0.003035252448171377,
+      "psnr": 25.178051819237126,
+      "ssim": 0.8670139312744141
+    },
+    {
+      "image_index": 105,
+      "image_path": "data\\tiny_nerf\\images\\frame_104.png",
+      "mse": 0.0021151164546608925,
+      "psnr": 26.746657161261545,
+      "ssim": 0.8922363519668579
+    }
+  ]
+}

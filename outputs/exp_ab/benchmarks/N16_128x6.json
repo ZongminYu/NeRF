@@ -1,0 +1,18 @@
+{
+  "steps": 220,
+  "warmup": 20,
+  "elapsed_seconds": 3.6554509995039552,
+  "iterations_per_second": 60.18409220363069,
+  "seconds_per_iteration": 0.016615686361381613,
+  "peak_gpu_memory_mb": 368.29296875,
+  "config": {
+    "num_samples": 16,
+    "hidden_dim": 128,
+    "num_layers": 6,
+    "position_frequencies": 8,
+    "direction_frequencies": 4,
+    "batch_size": 4096,
+    "seed": 42,
+    "device": "cuda"
+  }
+}

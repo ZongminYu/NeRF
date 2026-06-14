@@ -1,0 +1,30 @@
+{
+  "final_loss": 0.003301447257399559,
+  "num_iterations": 2000,
+  "train_rays": 920000,
+  "eval_split": "test",
+  "efficiency": {
+    "elapsed_seconds": 306.10575940000126,
+    "iterations_per_second": 6.533689545470184,
+    "seconds_per_iteration": 0.15305287970000064,
+    "peak_gpu_memory_mb": 2800.47119140625
+  },
+  "train_config": {
+    "iterations": 2000,
+    "batch_size": 4096,
+    "learning_rate": 0.0005,
+    "num_samples": 128,
+    "hidden_dim": 128,
+    "num_layers": 6,
+    "position_frequencies": 8,
+    "direction_frequencies": 4,
+    "seed": 42,
+    "device": "cuda"
+  },
+  "eval": {
+    "num_images": 14,
+    "mse": 0.003517462156846055,
+    "psnr": 24.7804939455853,
+    "ssim": 0.873391500541142
+  }
+}

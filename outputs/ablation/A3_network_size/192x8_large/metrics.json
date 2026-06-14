@@ -1,0 +1,12 @@
+{
+  "final_loss": 0.00400189682841301,
+  "num_iterations": 2000,
+  "train_rays": 920000,
+  "eval_split": "test",
+  "eval": {
+    "num_images": 14,
+    "mse": 0.003248974514592971,
+    "psnr": 25.113832673042758,
+    "ssim": 0.8733981932912555
+  }
+}

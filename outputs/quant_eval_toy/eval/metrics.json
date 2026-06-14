@@ -1,0 +1,40 @@
+{
+  "checkpoint": "D:\\projects\\NeRF\\outputs\\quant_eval_toy\\checkpoints\\latest.pt",
+  "dataset_dir": "D:\\projects\\NeRF\\tmp\\toy_scene",
+  "split": "test",
+  "num_images": 2,
+  "mse": {
+    "mean": 0.1361670196056366,
+    "std": 0.010143712162971497,
+    "min": 0.1260233074426651,
+    "max": 0.1463107317686081
+  },
+  "psnr": {
+    "mean": 8.671364721100364,
+    "std": 0.32412654537140995,
+    "min": 8.347238175728954,
+    "max": 8.995491266471774
+  },
+  "ssim": {
+    "mean": 0.4747459441423416,
+    "std": 0.003386363387107849,
+    "min": 0.47135958075523376,
+    "max": 0.47813230752944946
+  },
+  "per_image": [
+    {
+      "image_index": 8,
+      "image_path": "tmp\\toy_scene\\images\\view_008.png",
+      "mse": 0.1463107317686081,
+      "psnr": 8.347238175728954,
+      "ssim": 0.47813230752944946
+    },
+    {
+      "image_index": 9,
+      "image_path": "tmp\\toy_scene\\images\\view_009.png",
+      "mse": 0.1260233074426651,
+      "psnr": 8.995491266471774,
+      "ssim": 0.47135958075523376
+    }
+  ]
+}
